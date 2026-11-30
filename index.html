@@ -16,7 +16,7 @@
     } else if (lang.indexOf("he") === 0 || lang.indexOf("iw") === 0) {
       target = "/he/";
     }
-    window.location.replace(target);
+    window.location.replace(target + window.location.hash);
   })();
 </script>
 </head>

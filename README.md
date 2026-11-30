@@ -1,6 +1,6 @@
 # law.ristar.co
 
-Legal documents (Privacy Policy, Terms of Use, Accessibility Statement) for the
+Legal documents (Privacy Policy, Terms of Use, Software License Agreement (EULA) for Rising Star Manager, RSM Screen and RSM Companion, Accessibility Statement) for the
 Rising Star website, in Hebrew, English, and Russian.
 
 ## Structure
